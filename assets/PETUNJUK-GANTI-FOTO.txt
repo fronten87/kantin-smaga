@@ -1,0 +1,5 @@
+Letakkan foto bagian depan sekolah di folder ini, lalu ubah background URL pada .hero-image di style.css menjadi:
+url('assets/foto-sekolah.jpg')
+
+Untuk foto setiap menu, isi properti image pada data menu di script.js dengan path file gambar, misalnya:
+image: "assets/soto.jpg"
