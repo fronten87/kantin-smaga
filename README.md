@@ -1,2 +1,0 @@
-# kantin-smaga
-web
